@@ -33,7 +33,7 @@ section{padding:96px 0;scroll-margin-top:70px}
 .btn.solid{background:var(--burg);border-color:var(--burg);color:#fff}
 .btn.solid:hover{background:var(--burg-d)}
 .btn.ghost:hover{background:var(--ink);color:#fff}
-.portrait{position:relative;aspect-ratio:4/5;background:var(--blush);margin:0 16px 16px 0;box-shadow:16px 16px 0 var(--burg)}
+.portrait{position:relative;aspect-ratio:4/5;background:var(--blush);margin:0;padding:0;border:1px solid var(--burg);outline:1px solid var(--burg);outline-offset:10px;box-sizing:border-box}
 .portrait .circle{position:absolute;left:50%;top:44%;width:68%;aspect-ratio:1;transform:translate(-50%,-50%);background:var(--burg);border-radius:50%}
 .portrait .ring{position:absolute;left:50%;top:44%;width:84%;aspect-ratio:1;transform:translate(-50%,-50%);border:1px solid var(--burg);border-radius:50%}
 .portrait .mono{position:absolute;left:50%;top:44%;transform:translate(-50%,-50%);font-family:var(--display);font-style:italic;font-size:clamp(60px,9vw,110px);color:var(--blush);z-index:1}
@@ -115,7 +115,7 @@ nav ul{display:none;position:absolute;top:70px;left:0;right:0;background:var(--p
 nav ul.open{display:flex}
 nav li a{display:block;padding:12px 0}
 .hero-grid,.case,.briefs{grid-template-columns:1fr;gap:36px}
-.portrait{max-width:420px;margin:0 12px 12px 0;box-shadow:12px 12px 0 var(--burg)}
+.portrait{width:calc(100% - 20px);max-width:400px;margin:10px auto}
 .stats,.earlier{grid-template-columns:1fr 1fr}
 .stat{border-right:0;padding-left:0;padding-bottom:22px}
 .paths{grid-template-columns:1fr}
