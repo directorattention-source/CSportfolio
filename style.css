@@ -158,3 +158,9 @@ nav li a{display:block;padding:12px 0}
 .bp{padding-top:56px}
 .bintro{margin:-8px 0 24px;color:#3d3234;max-width:640px}.bintro[hidden]{display:none}
 .vgrid{align-items:start}.vid.st{aspect-ratio:4/5}
+.grp{margin-bottom:40px}.grp[hidden]{display:none}
+.sth{font:500 12.5px var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--burg);margin:0 0 14px}
+.sg .vid{aspect-ratio:4/5;background:#fff;border:1px solid var(--line)}
+.sg .vid img{height:calc(100% - 48px);object-fit:contain;background:#fff}
+.sg .vid .vl{padding:8px 12px;height:48px;background:var(--paper);color:var(--ink);display:flex;flex-direction:column;justify-content:center;border-top:1px solid var(--line)}
+.sg .vid .vl b{font-size:16px}

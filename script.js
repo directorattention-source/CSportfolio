@@ -9,7 +9,7 @@ addEventListener('scroll',()=>{let i=0;secs.forEach((s,k)=>{if(s&&s.getBoundingC
 
 (function(){var vs=document.querySelectorAll('button.vid');if(!vs.length)return;
 var chips=document.querySelectorAll('.chip'),intros=document.querySelectorAll('.bintro');
-function show(f){vs.forEach(function(v){v.hidden=f==='top'?!v.dataset.top:v.dataset.b!==f});intros.forEach(function(p){p.hidden=p.dataset.b!==f})}
+function show(f){vs.forEach(function(v){v.hidden=f==='top'?!v.dataset.top:v.dataset.b!==f});intros.forEach(function(p){p.hidden=p.dataset.b!==f});document.querySelectorAll('.grp').forEach(function(g){g.hidden=!g.querySelector('.vid:not([hidden])')})}
 chips.forEach(function(c){c.onclick=function(){chips.forEach(function(x){x.classList.remove('on')});c.classList.add('on');show(c.dataset.f)}});show('top');
 var lb=document.getElementById('lb'),inn=lb.querySelector('.lbin');
 function close(){lb.hidden=true;inn.innerHTML=''}
