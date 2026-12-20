@@ -145,3 +145,14 @@ nav li a{display:block;padding:12px 0}
 .lbx{position:absolute;top:18px;right:20px;background:var(--paper);border:0;padding:10px 16px;font:500 13px var(--body);letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
 @media(max-width:900px){.vgrid{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:560px){.vgrid{grid-template-columns:repeat(2,1fr);gap:12px}}
+
+.brow{margin-bottom:56px}
+.bh{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin-bottom:18px;border-bottom:1px solid var(--ink);padding-bottom:12px}
+.bh h3{font-size:34px}.bh h3 a{color:inherit;text-decoration:none}
+.bh .all{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--burg);text-decoration:none;font-weight:500}
+.vid.more{display:flex;align-items:center;justify-content:center;text-align:center;background:var(--burg);color:#fff;text-decoration:none;padding:20px}
+.vid.more span{font:400 24px/1.25 var(--display)}
+.vid.more i{display:block;font-style:normal;font-size:30px;margin-top:10px}
+.vid .bd{position:absolute;left:12px;top:12px;font:500 11px var(--body);letter-spacing:.1em;text-transform:uppercase;background:var(--paper);color:var(--burg);padding:6px 9px;font-style:normal;z-index:2}
+.back{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--burg);text-decoration:none;font-weight:500}
+.bp{padding-top:56px}
