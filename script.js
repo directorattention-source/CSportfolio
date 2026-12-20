@@ -6,3 +6,18 @@ u&&u.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>u.classList
 const links=[...document.querySelectorAll('nav a')];
 const secs=links.map(a=>document.querySelector(a.getAttribute('href')));
 addEventListener('scroll',()=>{let i=0;secs.forEach((s,k)=>{if(s&&s.getBoundingClientRect().top<140)i=k});links.forEach((a,k)=>a.classList.toggle('on',k===i))},{passive:true});
+
+(function(){var g=document.querySelector('.vgrid');if(!g)return;
+var chips=document.querySelectorAll('.chip'),vs=g.querySelectorAll('.vid');
+chips.forEach(function(c){c.onclick=function(){chips.forEach(function(x){x.classList.remove('on')});c.classList.add('on');
+vs.forEach(function(v){v.hidden=c.dataset.f!=='all'&&v.dataset.b!==c.dataset.f})}});
+var lb=document.getElementById('lb'),inn=lb.querySelector('.lbin');
+function close(){lb.hidden=true;inn.innerHTML=''}
+vs.forEach(function(v){v.onclick=function(){var t=v.dataset.type,s=v.dataset.src,h;
+if(t==='mp4')h='<video src="'+s+'" controls autoplay playsinline></video>';
+else if(t==='img')h='<img src="'+s+'" alt="">';
+else h='<iframe src="'+s+'" allow="autoplay" allowfullscreen></iframe>';
+inn.innerHTML=h;lb.hidden=false}});
+lb.querySelector('.lbx').onclick=close;lb.onclick=function(e){if(e.target===lb)close()};
+document.addEventListener('keydown',function(e){if(e.key==='Escape')close()});
+})();
