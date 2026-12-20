@@ -156,3 +156,4 @@ nav li a{display:block;padding:12px 0}
 .vid .bd{position:absolute;left:12px;top:12px;font:500 11px var(--body);letter-spacing:.1em;text-transform:uppercase;background:var(--paper);color:var(--burg);padding:6px 9px;font-style:normal;z-index:2}
 .back{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--burg);text-decoration:none;font-weight:500}
 .bp{padding-top:56px}
+.bintro{margin:-8px 0 24px;color:#3d3234;max-width:640px}.bintro[hidden]{display:none}
