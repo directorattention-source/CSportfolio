@@ -178,7 +178,7 @@ nav li a{display:block;padding:12px 0}
 .csd .chev{width:28px;height:28px;border:1px solid var(--ink);border-radius:50%;position:relative;justify-self:end}
 .csd .chev::before,.csd .chev::after{content:"";position:absolute;left:7px;right:7px;top:50%;height:1px;background:var(--ink);transition:transform .2s}
 .csd .chev::after{transform:rotate(90deg)}.csd[open] .chev::after{transform:rotate(0)}
-.csd .cs{padding:4px 0 44px;max-width:none}
+.csd .cs{padding:4px 0 44px;max-width:44em}
 .csd h4{font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--burg);font-weight:500;margin:24px 0 8px}.csd h4:first-child{margin-top:0}
 .csd .cs p{color:#3d3234}
 @media (max-width:820px){.csd summary{grid-template-columns:1fr 28px}.csd .keys{grid-column:1/-1;grid-row:2;gap:10px 16px}}
